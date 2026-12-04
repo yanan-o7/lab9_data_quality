@@ -1,7 +1,35 @@
 # lab9_data_quality
 
-<img width="1000" height="600" alt="age_distribution" src="https://github.com/user-attachments/assets/0f9cd3de-4ba7-4a82-83d9-4da80765184c" />
+## Как запустить
+1. Запустите: python data_quality_framework.py
+   → Должен создать отчет и графики
 
-<img width="1000" height="600" alt="completeness" src="https://github.com/user-attachments/assets/982c5399-8b7e-4916-bbfd-3f1668093676" />
+2. Запустите: python dashboard.py
+   → Откройте http://localhost:5000 - должен быть дашборд
 
-<img width="1000" height="600" alt="salary_by_department" src="https://github.com/user-attachments/assets/eb934be4-2c95-4766-aa17-dfad88eaf43c" />
+3. Запустите: python notifications.py
+   → Должны увидеть уведомления в консоли
+
+4. Запустите: python test_data_quality.py
+   → Все тесты должны пройти
+
+## Проверяет
+1. Полнота данных (Completeness)
+
+2. Точность данных (Accuracy)
+
+3. Консистентность данных (Consistency)
+
+4. Обнаружение дрифта данных (Data Drift)
+
+## Примеры проблем
+
+Completeness - Пропущенное имя сотрудника
+
+Accuracy - Отрицательная зарплата
+
+Consistency - Несоответствие категории зарплаты
+
+Data Drift - Изменение распределения департаментов
+
+## Для настройки email используется файл config.json
